@@ -1,0 +1,21 @@
+{
+  "name": "playwright-visual-accessibility-qa",
+  "version": "1.0.0",
+  "description": "Playwright + axe-core WCAG accessibility and visual regression suite for the TodoMVC demo.",
+  "private": true,
+  "license": "MIT",
+  "author": "Sanwal Farooq",
+  "scripts": {
+    "test": "playwright test",
+    "test:a11y": "playwright test accessibility",
+    "test:visual": "playwright test visual",
+    "snapshots": "playwright test visual --update-snapshots",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.1",
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
